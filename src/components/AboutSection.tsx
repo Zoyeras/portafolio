@@ -96,7 +96,7 @@ const AboutSection = ({ language }: { language: Language }) => {
         "APIs REST",
       ],
       stats: [
-        { value: "1+ año", label: "Experiencia" },
+        { value: "2+ años", label: "Experiencia" },
         {
           value: String(portfolioProjects.length),
           label: "Proyectos",

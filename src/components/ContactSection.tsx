@@ -36,8 +36,8 @@ const ContactSection = ({ language }: { language: Language }) => {
     {
       icon: "/imagenes/iconoGmail.png",
       label: { es: "Email", en: "Email" },
-      value: "loaizaocampos@gmail.com",
-      link: "mailto:loaizaocampos@gmail.com",
+      value: "zoyeras.dev@gmail.com",
+      link: "mailto:zoyeras.dev@gmail.com",
       accentBg: "rgb(239 68 68 / 0.07)",
       accentBorder: "rgb(239 68 68 / 0.2)",
     },
