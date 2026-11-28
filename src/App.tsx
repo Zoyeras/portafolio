@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import HomePage from "./pages/HomePage";
-import ContactSection from "./components/ContactSection";
 import type { Language } from "./types/language";
 
 function App() {
@@ -22,14 +21,13 @@ function App() {
     <div className="app-shell">
       <Navbar language={language} onLanguageChange={setLanguage} />
       <HomePage language={language} />
-      <ContactSection language={language} />
 
       <footer className="site-footer">
         <div className="site-footer__inner">
           <a className="site-footer__brand" href="#inicio" aria-label="Zoyeras, volver al inicio">
             Z<span>.</span>
           </a>
-          <span className="site-footer__copy">© {new Date().getFullYear()} Samuel Loaiza · Colombia</span>
+          <span className="site-footer__copy">© {new Date().getFullYear()} Samuel Loaiza · Bogotá, Colombia</span>
           <span className="site-footer__note">
             {language === "es" ? "Hecho para resolver cosas reales." : "Built to solve real things."}
           </span>
