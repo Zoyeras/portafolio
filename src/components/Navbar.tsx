@@ -2,9 +2,9 @@ import { useState, useEffect, type MouseEvent } from "react";
 import type { Language } from "../types/language";
 
 const NAV_ITEMS = [
-  { id: "sobremi",  label: { es: "Sobre mí",  en: "About"    } },
-  { id: "proyectos",label: { es: "Proyectos", en: "Projects" } },
-  { id: "contacto", label: { es: "Contacto",  en: "Contact"  } },
+  { id: "sobremi", label: { es: "Perfil", en: "About" } },
+  { id: "proyectos", label: { es: "Trabajo", en: "Work" } },
+  { id: "contacto", label: { es: "Contacto", en: "Contact" } },
 ];
 
 const Navbar = ({
@@ -28,8 +28,13 @@ const Navbar = ({
       setScrollProgress(docH > 0 ? (sy / docH) * 100 : 0);
       setScrolled(sy > 20);
 
+      if (sy < window.innerHeight * 0.55) {
+        setActiveSection("");
+        return;
+      }
+
       const ref = window.innerHeight * 0.35;
-      let current = sectionIds[0] ?? "";
+      let current = "";
       let minDist = Infinity;
       sectionIds.forEach((id) => {
         const el = document.getElementById(id);
@@ -58,61 +63,35 @@ const Navbar = ({
   };
 
   return (
-    <nav className={`fixed top-0 w-full z-50 transition-all duration-400 ${scrolled ? "py-3" : "py-5"}`}>
-
-      {/* Barra de progreso de scroll */}
+    <nav className={`site-nav ${scrolled ? "site-nav--scrolled" : ""}`}>
       <div
-        className="absolute top-0 left-0 h-[2px] transition-all duration-150"
-        style={{
-          width: `${scrollProgress}%`,
-          background: "linear-gradient(90deg, var(--green), var(--purple-light))",
-        }}
+        className="site-nav__progress"
+        style={{ width: `${scrollProgress}%` }}
       />
-
-      {/* Fondo frosted — solo cuando hay scroll */}
-      <div
-        className={`absolute inset-0 transition-all duration-400 ${
-          scrolled
-            ? "bg-[#05020f]/85 backdrop-blur-lg border-b border-purple-900/40 shadow-xl shadow-black/30"
-            : "bg-transparent"
-        }`}
-      />
-
-      <div className="relative max-w-7xl mx-auto px-6 flex justify-between items-center">
-
-        {/* Logo */}
+      <div className="site-nav__inner">
         <a
-          href="#"
-          className="group flex items-center gap-2"
+          href="#inicio"
+          className="site-brand"
           onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
         >
-          <div className="w-8 h-8 rounded-lg bg-green-400/10 border border-green-400/25 flex items-center justify-center transition-all duration-200 group-hover:bg-green-400/18 group-hover:border-green-400/50">
-            <span className="text-green-400 font-bold text-sm" style={{ fontFamily: "var(--font-display)" }}>Z</span>
-          </div>
-          <span className="text-xl font-bold text-white tracking-tight transition-colors duration-200 group-hover:text-green-400" style={{ fontFamily: "var(--font-display)" }}>
-            Zoyeras
-          </span>
+          <span className="site-brand__mark">Z<span>.</span></span>
+          <span className="site-brand__name">ZOYERAS<small>Samuel Loaiza</small></span>
         </a>
 
-        {/* Desktop */}
-        <div className="hidden md:flex items-center gap-5">
-          <ul className="flex gap-1 items-center bg-white/[0.03] rounded-full px-2 py-1.5 border border-white/[0.06]">
+        <div className="site-nav__desktop">
+          <ul className="site-nav__links">
             {NAV_ITEMS.map((item) => (
               <li key={item.id}>
                 <a
                   href={`#${item.id}`}
                   onClick={(e) => handleNavClick(e, item.id)}
-                  className={`relative px-4 py-1.5 rounded-full text-sm font-medium tracking-wide transition-all duration-200 block ${
+                  className={`site-nav__link ${
                     activeSection === item.id
-                      ? "text-white bg-white/10"
-                      : "text-purple-300/75 hover:text-white hover:bg-white/5"
+                      ? "is-active"
+                      : ""
                   }`}
-                  style={{ fontFamily: "var(--font-display)" }}
                 >
                   {item.label[language]}
-                  {activeSection === item.id && (
-                    <span className="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-green-400" />
-                  )}
                 </a>
               </li>
             ))}
@@ -120,61 +99,56 @@ const Navbar = ({
 
           <button
             onClick={() => onLanguageChange(language === "es" ? "en" : "es")}
-            className="px-4 py-1.5 rounded-full border border-green-400/25 bg-green-400/5 text-sm font-semibold text-green-400 hover:text-white hover:bg-green-400/12 hover:border-green-400/45 transition-all duration-200"
-            style={{ fontFamily: "var(--font-display)" }}
+            className="site-nav__language"
             aria-label={language === "es" ? "Cambiar a inglés" : "Switch to Spanish"}
           >
             {language === "es" ? "EN" : "ES"}
           </button>
+          <a className="site-nav__cta" href="#contacto">
+            {language === "es" ? "Hablemos" : "Let's talk"}<span aria-hidden="true">↗</span>
+          </a>
         </div>
 
-        {/* Mobile hamburger */}
         <button
-          className="md:hidden text-green-400 hover:text-white transition-colors p-2 rounded-lg hover:bg-white/5"
+          className="site-nav__toggle"
           onClick={() => setIsOpen(!isOpen)}
-          aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+          aria-label={isOpen ? (language === "es" ? "Cerrar menú" : "Close menu") : (language === "es" ? "Abrir menú" : "Open menu")}
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation"
         >
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
             {isOpen
-              ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              ? <path strokeLinecap="round" strokeLinejoin="round" d="m6 6 12 12M18 6 6 18" />
+              : <path strokeLinecap="round" strokeLinejoin="round" d="M3 7h18M3 12h12M3 17h18" />
             }
           </svg>
         </button>
       </div>
 
-      {/* Mobile dropdown */}
-      <div className={`md:hidden overflow-hidden transition-all duration-300 ${isOpen ? "max-h-80 opacity-100 mt-2" : "max-h-0 opacity-0"}`}>
-        <div className="mx-4 bg-[#0d0820]/96 py-4 px-4 rounded-2xl border border-purple-800/45 backdrop-blur-xl shadow-xl shadow-black/40">
+      <div className="site-nav__mobile" id="mobile-navigation" hidden={!isOpen}>
+        <div className="site-nav__mobile-top">
           <button
-            className="mb-4 w-full px-3 py-2 rounded-xl border border-purple-500/25 bg-purple-900/25 text-sm font-semibold text-green-300 hover:text-white hover:border-green-400/40 transition-colors"
-            style={{ fontFamily: "var(--font-display)" }}
+            className="site-nav__language"
             onClick={() => onLanguageChange(language === "es" ? "en" : "es")}
           >
-            {language === "es" ? "Switch to English" : "Cambiar a Español"}
+            {language === "es" ? "English" : "Español"}<span aria-hidden="true">↗</span>
           </button>
-          <ul className="space-y-1">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.id}>
-                <a
-                  href={`#${item.id}`}
-                  onClick={(e) => handleNavClick(e, item.id)}
-                  className={`flex items-center gap-2.5 py-2.5 px-4 rounded-xl font-medium transition-colors duration-200 ${
-                    activeSection === item.id
-                      ? "text-white bg-purple-800/55 border border-purple-600/35"
-                      : "text-purple-300 hover:text-white hover:bg-purple-800/25"
-                  }`}
-                  style={{ fontFamily: "var(--font-display)" }}
-                >
-                  {activeSection === item.id && (
-                    <span className="w-1.5 h-1.5 rounded-full bg-green-400 flex-shrink-0" />
-                  )}
-                  {item.label[language]}
-                </a>
-              </li>
-            ))}
-          </ul>
         </div>
+        <ul className="site-nav__mobile-links">
+          {NAV_ITEMS.map((item, index) => (
+            <li key={item.id}>
+              <a
+                href={`#${item.id}`}
+                onClick={(e) => handleNavClick(e, item.id)}
+                className={`site-nav__mobile-link ${activeSection === item.id ? "is-active" : ""}`}
+              >
+                <span className="site-nav__mobile-number">0{index + 1}</span>
+                {item.label[language]}
+                <span className="site-nav__mobile-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </nav>
   );
