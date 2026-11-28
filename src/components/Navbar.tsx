@@ -100,7 +100,7 @@ const Navbar = ({
           <button
             onClick={() => onLanguageChange(language === "es" ? "en" : "es")}
             className="site-nav__language"
-            aria-label={language === "es" ? "Cambiar a inglés" : "Switch to Spanish"}
+            aria-label={language === "es" ? "EN: cambiar a inglés" : "ES: switch to Spanish"}
           >
             {language === "es" ? "EN" : "ES"}
           </button>

@@ -1,0 +1,32 @@
+# Samuel Loaiza · Zoyeras Dev
+
+> Desarrollador full-stack y diseñador web en Bogotá, Colombia. Construye aplicaciones web a medida con React, TypeScript, .NET 10, SQL Server y PostgreSQL. Portafolio bilingüe (ES/EN). Full-stack developer and web designer based in Bogotá, Colombia; builds custom web applications with React, TypeScript, .NET 10, SQL Server and PostgreSQL.
+
+Sitio: https://portafolio-xi-three-59.vercel.app
+Idiomas: español (por defecto) e inglés (botón EN/ES en la barra superior).
+
+## Secciones
+
+- [Inicio](https://portafolio-xi-three-59.vercel.app/#inicio): presentación y llamado a la acción.
+- [Perfil](https://portafolio-xi-three-59.vercel.app/#sobremi): experiencia, stack técnico y enfoque de trabajo.
+- [Trabajo](https://portafolio-xi-three-59.vercel.app/#proyectos): proyectos destacados con descripción, tecnologías y enlaces.
+- [Contacto](https://portafolio-xi-three-59.vercel.app/#contacto): correo, LinkedIn, teléfono y CV.
+
+## Proyectos
+
+- [Servi-Récord](https://www.servirecord.com): sitio en producción para Montacargas Servi-Récord (Next.js 15, React 19, TypeScript, Tailwind CSS v4). Código: https://github.com/Zoyeras/ruby-plantilla
+- [CoworkingReservations](https://github.com/Zoyeras/CoworkingReservations): gestión de coworking con reservas en tiempo real (.NET 10, SignalR, PostgreSQL). En producción para un espacio real; sin demo pública.
+- [MotorOn](https://github.com/Zoyeras/motoron-frontend): gestión de flotilla vehicular (React, TypeScript, .NET 10). Backend: https://github.com/Zoyeras/motoron-backend. Terminado, pendiente de despliegue.
+- [CrudUdemy](https://github.com/Zoyeras/pwc-prueba-tecnica-samuel): CRUD de tarjetas de crédito (Angular 21, .NET 10, SQL Server 2022, Docker Compose). Sin demo pública.
+- [TaskManager](https://github.com/Zoyeras/TaskManager_frontend): tablero Kanban con roles y API segura (React, .NET 10, PostgreSQL). Backend: https://github.com/Zoyeras/TaskManager_backend. Sin demo pública.
+
+## Perfil y contacto
+
+- [Currículum (CV)](https://cv-kappa-rust.vercel.app/): hoja de vida en línea.
+- [Correo](mailto:zoyeras.dev@gmail.com): contacto directo.
+- [LinkedIn](https://www.linkedin.com/in/samueldavidloaiza/)
+- [GitHub](https://github.com/Zoyeras)
+
+## Optional
+
+- [ARD manifest](https://portafolio-xi-three-59.vercel.app/.well-known/ard.json): entradas de recursos agénticos del sitio en formato Agentic Resource Discovery.

@@ -1,0 +1,22 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Samuel Loaiza · Zoyeras Dev",
+    "documentationUrl": "https://portafolio-xi-three-59.vercel.app/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:portafolio-xi-three-59.vercel.app:portfolio:llms-txt",
+      "displayName": "Resumen del portafolio de Samuel Loaiza (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://portafolio-xi-three-59.vercel.app/llms.txt",
+      "description": "Resumen en Markdown del portafolio: secciones, proyectos, repositorios, CV y contacto de Samuel Loaiza (Zoyeras Dev).",
+      "capabilities": ["PortfolioSummary", "ProjectList"],
+      "representativeQueries": [
+        "quién es Samuel Loaiza y qué proyectos ha desarrollado",
+        "resumen del portafolio de Zoyeras Dev",
+        "who is Zoyeras Dev and what projects has he built"
+      ]
+    }
+  ]
+}
