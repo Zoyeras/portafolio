@@ -88,6 +88,66 @@ export const portfolioProjects: PortfolioProject[] = [
     },
   },
   {
+    title: { es: "CrudUdemy", en: "CrudUdemy" },
+    description: {
+      es: "CRUD fullstack de tarjetas de crédito con validaciones de formato — Angular 21 + .NET 10 + SQL Server 2022, todo levantado con Docker Compose.",
+      en: "Fullstack credit card CRUD with format validations — Angular 21 + .NET 10 + SQL Server 2022, everything orchestrated with Docker Compose.",
+    },
+    image: "/imagenes/Capturas Proyectos/imgCrudUdemy.png",
+    technologies: [
+      "Angular 21",
+      "TypeScript",
+      "Tailwind CSS",
+      ".NET 10",
+      "Entity Framework Core",
+      "SQL Server 2022",
+      "Docker Compose",
+    ],
+    details: {
+      es: `<p><strong>Problema:</strong> demostrar un flujo CRUD completo (crear, leer, actualizar, eliminar) con validaciones reales: formato de número de tarjeta, fecha de expiración y manejo centralizado de errores.</p>
+<p><strong>Mi rol:</strong> desarrollo fullstack completo — backend .NET 10 con EF Core y migraciones automáticas, frontend Angular 21 standalone con directivas de formato, y orquestación total con Docker Compose (SQL Server + API + frontend con nginx).</p>
+<ul><li>Backend .NET 10 Web API con Entity Framework Core</li><li>Frontend Angular 21 (standalone) + Tailwind CSS v4</li><li>Directivas de formato para número de tarjeta y fecha de expiración</li><li>SQL Server 2022 con migraciones automáticas</li><li>Docker Compose: 3 servicios (db, api, frontend con nginx)</li><li>API interactiva con Scalar</li><li>Middleware global de errores</li></ul>`,
+      en: `<p><strong>Problem:</strong> demonstrate a complete CRUD flow (create, read, update, delete) with real validations: card number formatting, expiration date and centralized error handling.</p>
+<p><strong>My role:</strong> complete fullstack development — .NET 10 backend with EF Core and automatic migrations, Angular 21 standalone frontend with formatting directives, and full Docker Compose orchestration (SQL Server + API + nginx frontend).</p>
+<ul><li>.NET 10 Web API with Entity Framework Core</li><li>Angular 21 (standalone) frontend + Tailwind CSS v4</li><li>Card number and expiration date formatting directives</li><li>SQL Server 2022 with automatic migrations</li><li>Docker Compose: 3 services (db, api, nginx frontend)</li><li>Interactive API with Scalar</li><li>Global error middleware</li></ul>`,
+    },
+    demoUrl: undefined,
+    frontendRepoUrl: undefined,
+    backendRepoUrl: "https://github.com/Zoyeras/pwc-prueba-tecnica-samuel",
+    noPublicDemoNote: {
+      es: "No hay demo pública en línea; levanta el stack completo con `docker compose up -d --build` o revisa el código en GitHub.",
+      en: "No public live demo; run the full stack with `docker compose up -d --build` or review the code on GitHub.",
+    },
+  },
+  {
+    title: { es: "Servi-Récord", en: "Servi-Récord" },
+    description: {
+      es: "Sitio web en producción para Montacargas Servi-Récord: alquiler, venta, servicio técnico, repuestos y transporte de montacargas industriales — Next.js 15 App Router con Server Components y Tailwind v4.",
+      en: "Production website for Montacargas Servi-Récord: rental, sales, technical service, spare parts and transport of industrial forklifts — Next.js 15 App Router with Server Components and Tailwind v4.",
+    },
+    image: "/imagenes/Capturas Proyectos/imgServiRecord.png",
+    technologies: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "lucide-react",
+    ],
+    details: {
+      es: `<p><strong>En producción activa:</strong> Sitio web real para un cliente, Montacargas Servi-Récord, desplegado en <a href="https://www.servirecord.com" target="_blank" rel="noopener noreferrer">servirecord.com</a>.</p>
+<p><strong>Problema:</strong> la empresa no tenía presencia web profesional y dependía del boca a boca para conseguir clientes.</p>
+<p><strong>Mi rol:</strong> diseño y desarrollo completo — arquitectura Next.js 15 App Router mezclando Server y Client Components, paleta industrial (navy, cian y amarillo), catálogo con búsqueda en tiempo real y formulario de contacto.</p>
+<ul><li>Next.js 15 App Router + React 19 + TypeScript</li><li>Tailwind CSS v4 configurado en CSS (@theme)</li><li>Server Components en 5 de 9 componentes</li><li>Catálogo de 9 equipos con búsqueda y filtros</li><li>Formulario de contacto + botón flotante de WhatsApp</li><li>Dark mode, SEO y OpenGraph con Metadata API</li><li>100% responsive (mobile-first)</li></ul>`,
+      en: `<p><strong>Active production:</strong> Real client website for Montacargas Servi-Récord, deployed at <a href="https://www.servirecord.com" target="_blank" rel="noopener noreferrer">servirecord.com</a>.</p>
+<p><strong>Problem:</strong> the company had no professional web presence and relied on word of mouth to win clients.</p>
+<p><strong>My role:</strong> complete design and development — Next.js 15 App Router architecture mixing Server and Client Components, industrial palette (navy, cyan and yellow), real-time search catalog and contact form.</p>
+<ul><li>Next.js 15 App Router + React 19 + TypeScript</li><li>Tailwind CSS v4 configured in CSS (@theme)</li><li>Server Components in 5 of 9 components</li><li>9-equipment catalog with search and filters</li><li>Contact form + floating WhatsApp button</li><li>Dark mode, SEO and OpenGraph with Metadata API</li><li>100% responsive (mobile-first)</li></ul>`,
+    },
+    demoUrl: "https://www.servirecord.com",
+    frontendRepoUrl: "https://github.com/Zoyeras/ruby-plantilla",
+    backendRepoUrl: undefined,
+  },
+  {
     title: { es: "TaskManager", en: "TaskManager" },
     description: {
       es: "Gestionar tareas en equipo con roles, tablero Kanban y API segura — proyecto fullstack .NET + React.",
