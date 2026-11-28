@@ -1,9 +1,11 @@
 import type { Language } from "../types/language";
+import { ChristmasLights, ChristmasTree, SantaHat } from "./ChristmasDecor";
 
 const HeroSection = ({ language }: { language: Language }) => {
   const copy = {
     es: {
       badge: "Disponible para nuevos proyectos",
+      christmas: "Edición Navidad · 2026",
       role: "Desarrollador fullstack · .NET + React",
       subtitle: "Diseño y construyo productos digitales de punta a punta: del modelo de datos a la última interacción.",
       projects: "Explorar trabajo",
@@ -16,6 +18,7 @@ const HeroSection = ({ language }: { language: Language }) => {
     },
     en: {
       badge: "Available for new projects",
+      christmas: "Christmas Edition · 2026",
       role: "Full-stack developer · .NET + React",
       subtitle: "I design and build digital products end to end: from the data model to the final interaction.",
       projects: "Explore my work",
@@ -33,6 +36,7 @@ const HeroSection = ({ language }: { language: Language }) => {
   return (
     <section id="inicio" className="hero-section">
       <div className="hero-grid" aria-hidden="true" />
+      <ChristmasLights />
       <div className="hero-container">
         <div className="hero-topline hero-enter hero-enter--1">
           <span>{t.label}</span>
@@ -41,7 +45,10 @@ const HeroSection = ({ language }: { language: Language }) => {
 
         <div className="hero-main">
           <div className="hero-copy">
-            <p className="availability hero-enter hero-enter--2"><span aria-hidden="true" />{t.badge}</p>
+            <div className="hero-badges hero-enter hero-enter--2">
+              <p className="festive-chip"><span aria-hidden="true">✦</span>{t.christmas}</p>
+              <p className="availability"><span aria-hidden="true" />{t.badge}</p>
+            </div>
             <h1 className="hero-title hero-enter hero-enter--3">
               <span>Samuel</span>
               <span className="hero-title__outline">Loaiza<span className="hero-title__period">.</span></span>
@@ -63,11 +70,13 @@ const HeroSection = ({ language }: { language: Language }) => {
 
           <div className="hero-visual hero-enter hero-enter--4">
             <div className="hero-visual__plate" aria-hidden="true" />
+            <ChristmasTree />
             <div className="hero-visual__cross hero-visual__cross--one" aria-hidden="true">+</div>
             <div className="hero-visual__cross hero-visual__cross--two" aria-hidden="true">+</div>
             <div className="hero-photo-frame">
               <img src="/imagenes/fotoMia-800.webp" alt={t.portrait} fetchPriority="high" />
             </div>
+            <SantaHat />
             <div className="hero-photo-caption">
               <span>SL / 001</span>
               <span>{language === "es" ? "Ingeniería de producto" : "Product engineering"}</span>

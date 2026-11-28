@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import HomePage from "./pages/HomePage";
 import ContactSection from "./components/ContactSection";
+import { Snowfall } from "./components/ChristmasDecor";
 import type { Language } from "./types/language";
 
 function App() {
@@ -19,7 +20,8 @@ function App() {
   }, [language]);
 
   return (
-    <div className="app-shell">
+    <div className="app-shell app-shell--christmas">
+      <Snowfall />
       <Navbar language={language} onLanguageChange={setLanguage} />
       <HomePage language={language} />
       <ContactSection language={language} />
@@ -31,7 +33,7 @@ function App() {
           </a>
           <span className="site-footer__copy">© {new Date().getFullYear()} Samuel Loaiza · Colombia</span>
           <span className="site-footer__note">
-            {language === "es" ? "Hecho para resolver cosas reales." : "Built to solve real things."}
+            {language === "es" ? "Felices fiestas · hecho para resolver cosas reales." : "Happy holidays · built to solve real things."}
           </span>
         </div>
       </footer>
