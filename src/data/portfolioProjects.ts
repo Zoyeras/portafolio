@@ -23,7 +23,7 @@ export const portfolioProjects: PortfolioProject[] = [
       es: "Sistema de gestión de coworking con reservas en tiempo real (SignalR) y API .NET 10 — actualmente en producción para un espacio real.",
       en: "Coworking management system with real-time bookings (SignalR) and .NET 10 API — currently in production for a real venue.",
     },
-    image: "/imagenes/Capturas Proyectos/imgCoworkingReservations.png",
+    image: "/imagenes/Capturas Proyectos/imgCoworkingReservations.webp",
     technologies: [
       ".NET 10",
       "Entity Framework Core",
@@ -57,7 +57,7 @@ export const portfolioProjects: PortfolioProject[] = [
       es: "Sistema fullstack para gestión de flotilla vehicular: control de gasolina, mantenimientos, ITV, seguro e incidencias — backend .NET 10 + frontend React.",
       en: "Fullstack fleet management system: fuel control, maintenance, ITV, insurance and incidents — .NET 10 backend + React frontend.",
     },
-    image: "/imagenes/Capturas Proyectos/imgMotorOn.png",
+    image: "/imagenes/Capturas Proyectos/imgMotorOn.webp",
     technologies: [
       "React",
       "TypeScript",
@@ -93,7 +93,7 @@ export const portfolioProjects: PortfolioProject[] = [
       es: "CRUD fullstack de tarjetas de crédito con validaciones de formato — Angular 21 + .NET 10 + SQL Server 2022, todo levantado con Docker Compose.",
       en: "Fullstack credit card CRUD with format validations — Angular 21 + .NET 10 + SQL Server 2022, everything orchestrated with Docker Compose.",
     },
-    image: "/imagenes/Capturas Proyectos/imgCrudUdemy.png",
+    image: "/imagenes/Capturas Proyectos/imgCrudUdemy.webp",
     technologies: [
       "Angular 21",
       "TypeScript",
@@ -125,7 +125,7 @@ export const portfolioProjects: PortfolioProject[] = [
       es: "Sitio web en producción para Montacargas Servi-Récord: alquiler, venta, servicio técnico, repuestos y transporte de montacargas industriales — Next.js 15 App Router con Server Components y Tailwind v4.",
       en: "Production website for Montacargas Servi-Récord: rental, sales, technical service, spare parts and transport of industrial forklifts — Next.js 15 App Router with Server Components and Tailwind v4.",
     },
-    image: "/imagenes/Capturas Proyectos/imgServiRecord.png",
+    image: "/imagenes/Capturas Proyectos/imgServiRecord.webp",
     technologies: [
       "Next.js 15",
       "React 19",
@@ -153,7 +153,7 @@ export const portfolioProjects: PortfolioProject[] = [
       es: "Gestionar tareas en equipo con roles, tablero Kanban y API segura — proyecto fullstack .NET + React.",
       en: "Team task management with roles, a Kanban board, and a secure API — fullstack .NET + React project.",
     },
-    image: "/imagenes/Capturas Proyectos/imgTaskManager.png",
+    image: "/imagenes/Capturas Proyectos/imgTaskManager.webp",
     technologies: [
       "React",
       "TypeScript",
