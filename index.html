@@ -5,6 +5,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="image"
+      href="/imagenes/fotoMia-800.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
@@ -78,6 +85,7 @@
       href="/Favicon/favicon-16x16.png"
     />
     <link rel="manifest" href="/Favicon/manifest.json" />
+    <link rel="ard" type="application/json" href="/.well-known/ard.json" />
     <meta name="msapplication-TileColor" content="#ffffff" />
     <meta
       name="msapplication-TileImage"
@@ -85,29 +93,134 @@
     />
     <meta name="theme-color" content="#100a17" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samuel Loaiza · Zoyeras Dev | Desarrollador Full-Stack & Web</title>
     <meta
       name="description"
-      content="Portafolio de Samuel Loaiza, desarrollador fullstack especializado en .NET, React y soluciones web escalables."
+      content="Desarrollo web a medida y aplicaciones full-stack con React, TypeScript y .NET. Soluciones digitales para negocios y equipos desde Bogotá, Colombia."
     />
     <meta name="author" content="Samuel Loaiza" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="%SITE_URL%/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Samuel Loaiza | Portafolio Fullstack" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:site_name" content="Zoyeras Dev" />
+    <meta property="og:locale" content="es_CO" />
+    <meta
+      property="og:title"
+      content="Samuel Loaiza · Zoyeras Dev | Desarrollador Full-Stack & Web"
+    />
     <meta
       property="og:description"
-      content="Proyectos y experiencia en desarrollo fullstack con .NET, React, TypeScript y PostgreSQL."
+      content="Desarrollo web a medida y aplicaciones full-stack con React, TypeScript y .NET. Soluciones digitales desde Bogotá, Colombia."
     />
-    <meta property="og:image" content="%SITE_URL%/imagenes/fotoMia-800.webp" />
+    <meta property="og:image" content="%SITE_URL%/imagenes/og-portafolio.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Portafolio de Samuel Loaiza, Zoyeras Dev: desarrollador full-stack y web en Bogotá, Colombia"
+    />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Samuel Loaiza | Portafolio Fullstack" />
+    <meta
+      name="twitter:title"
+      content="Samuel Loaiza · Zoyeras Dev | Desarrollador Full-Stack & Web"
+    />
     <meta
       name="twitter:description"
-      content="Portafolio profesional con proyectos fullstack y enfoque en soluciones escalables."
+      content="Desarrollo web a medida y aplicaciones full-stack con React, TypeScript y .NET desde Bogotá, Colombia."
     />
-    <meta name="twitter:image" content="%SITE_URL%/imagenes/fotoMia-800.webp" />
-    <title>Samuel Loaiza | Portafolio Fullstack</title>
+    <meta name="twitter:image" content="%SITE_URL%/imagenes/og-portafolio.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Portafolio de Samuel Loaiza, Zoyeras Dev: desarrollador full-stack y web en Bogotá, Colombia"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "%SITE_URL%/#person",
+            "name": "Samuel David Loaiza Ocampo",
+            "alternateName": ["Samuel Loaiza", "Zoyeras", "Zoyeras Dev"],
+            "jobTitle": "Desarrollador Full-Stack y Diseñador Web",
+            "url": "%SITE_URL%",
+            "image": "%SITE_URL%/imagenes/og-portafolio.png",
+            "email": "mailto:zoyeras.dev@gmail.com",
+            "telephone": "+573112617910",
+            "knowsAbout": [
+              "React",
+              "TypeScript",
+              "C#",
+              ".NET Core",
+              "SQL Server",
+              "Node.js",
+              "Tailwind CSS",
+              "Diseño Web"
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Bogotá",
+              "addressCountry": "CO"
+            },
+            "sameAs": [
+              "https://github.com/Zoyeras",
+              "https://www.linkedin.com/in/samueldavidloaiza/"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "%SITE_URL%/#service",
+            "name": "Zoyeras Dev",
+            "url": "%SITE_URL%",
+            "image": "%SITE_URL%/imagenes/og-portafolio.png",
+            "founder": { "@id": "%SITE_URL%/#person" },
+            "areaServed": [
+              { "@type": "City", "name": "Bogotá" },
+              { "@type": "Country", "name": "Colombia" }
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Bogotá",
+              "addressCountry": "CO"
+            },
+            "email": "zoyeras.dev@gmail.com",
+            "telephone": "+573112617910"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Samuel Loaiza · Zoyeras Dev</h1>
+        <p>
+          Desarrollador full-stack y diseñador web en Bogotá, Colombia.
+          Diseño y construyo productos digitales de punta a punta, del modelo
+          de datos a la interfaz.
+        </p>
+        <h2>Stack principal</h2>
+        <p>React, TypeScript, C#, .NET, SQL Server, PostgreSQL, Node.js, Tailwind CSS.</p>
+        <h2>Proyectos</h2>
+        <ul>
+          <li>CoworkingReservations: gestión de coworking con reservas en tiempo real (.NET 10, SignalR, PostgreSQL).</li>
+          <li>MotorOn: gestión de flotilla vehicular (React, TypeScript, .NET 10).</li>
+          <li>CrudUdemy: CRUD de tarjetas de crédito (Angular, .NET 10, SQL Server, Docker).</li>
+          <li><a href="https://www.servirecord.com">Servi-Récord</a>: sitio web de montacargas industriales (Next.js, React, Tailwind CSS).</li>
+          <li>TaskManager: tablero Kanban con roles y API segura (React, .NET 10, PostgreSQL).</li>
+        </ul>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:zoyeras.dev@gmail.com">zoyeras.dev@gmail.com</a></li>
+          <li><a href="tel:+573112617910">+57 311 261 7910</a></li>
+          <li><a href="https://www.linkedin.com/in/samueldavidloaiza/">LinkedIn</a></li>
+          <li><a href="https://github.com/Zoyeras">GitHub</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

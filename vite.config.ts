@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 const siteUrl =
   process.env.VITE_SITE_URL?.replace(/\/$/, "") ||
-  "https://portafolio-xi-three-59.vercel.app";
+  "https://zoyeras.dev";
 
 // https://vite.dev/config/
 export default defineConfig({
